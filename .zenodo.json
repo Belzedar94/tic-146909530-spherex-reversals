@@ -1,0 +1,23 @@
+{
+  "title": "Opposite Changes in the Short- and Long-Wavelength Fluxes of the Nearby Dipper TIC 146909530 in NASA SPHEREx \u2014 Data, Checks, and Manuscript",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jim\u00e9nez Alba, David",
+      "affiliation": "Independent Researcher, Spain"
+    }
+  ],
+  "keywords": [
+    "SPHEREx",
+    "Gaia DR4",
+    "TESS",
+    "dipper stars",
+    "infrared variability",
+    "circumstellar dust",
+    "archival astronomy"
+  ]
+}

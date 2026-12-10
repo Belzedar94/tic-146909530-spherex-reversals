@@ -1,0 +1,156 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{geometry,graphicx,amsmath,booktabs,amssymb,microtype}
+\geometry{left=29mm,right=29mm,top=23mm,bottom=23mm,footskip=11mm}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000\widowpenalty=10000
+\newcommand{\arc}{^{\prime\prime}}
+\usepackage[hidelinks,unicode,pdftitle={Opposite changes in the infrared flux of TIC 146909530},pdfauthor={David Jiménez Alba},pdfsubject={SPHEREx, TESS, Gaia DR4 and ZTF}]{hyperref}
+\newcommand{\sect}[2]{\par\pdfbookmark[1]{#1 #2}{s#1}\noindent{\large\bfseries #1\quad #2\par}\nobreak\vspace{6pt}\noindent\ignorespaces}
+\newcommand{\sub}[1]{\par\addvspace{11pt}\noindent{\bfseries #1\par}\nobreak\vspace{3pt}\noindent\ignorespaces}
+\newcommand{\head}[2]{\par\pdfbookmark[1]{#1}{#2}\noindent{\large\bfseries #1\par}\nobreak\vspace{5pt}\noindent\ignorespaces}
+\newcommand{\fig}[3]{\par\vspace{12pt}\noindent\begin{minipage}{\linewidth}
+\centering\includegraphics[width=.99\linewidth]{#2.pdf}\par\vspace{4pt}
+\raggedright\fontsize{9.1}{11.1}\selectfont\textbf{Fig.~#1.} #3\par\end{minipage}\par\vspace{11pt}}
+\newcommand{\tabletop}[2]{\par\vspace{11pt}\noindent\begin{minipage}{\linewidth}
+{\raggedright\fontsize{9.1}{11.1}\selectfont\textbf{Table~#1.} #2\par}\vspace{5pt}
+\centering\fontsize{9.6}{11.6}\selectfont\renewcommand{\arraystretch}{1.12}}
+\newcommand{\tnote}[1]{\par\vspace{4pt}{\raggedright\fontsize{9.1}{11.1}\selectfont #1\par}}
+\newcommand{\tableend}{\end{minipage}\par\vspace{11pt}}
+\newcommand{\entry}[2]{\par\noindent\hangindent=1.2em\href{#1}{#2}}
+\raggedbottom
+\begin{document}
+\pdfbookmark[1]{1 Introduction}{s1}
+\begin{center}
+{\fontsize{17}{20}\selectfont Opposite changes in the short- and long-wavelength\\[2pt] fluxes of the nearby dipper TIC\,146909530\par}
+\vspace{7pt}{\large David Jim\'enez Alba\par}
+\vspace{4pt}4 December 2026 \quad $\cdot$ \quad Draft for review\par
+\end{center}
+\vspace{5pt}
+\begin{quotation}\small\noindent
+Between 2025 October 1 and 12, TIC\,146909530 faded by 45 per cent at $0.796\,\mu$m and brightened by 23 per cent at $2.607\,\mu$m. SPHEREx recorded both wavelengths at each visit. In a second pair of visits, the flux rose by 45 per cent at $1.815\,\mu$m and fell by 25 per cent at $4.568\,\mu$m. These are the two closest wavelength matches among 119 repeat comparisons. We recover both changes with aperture and point-spread-function photometry. A third pair shows a factor of 15 decline at $1.167\,\mu$m with a difference colour consistent with a stellar photosphere. In 2026 October, TESS independently recorded a rapid rise during a SPHEREx scan. Most changes have the same sign in both channels, but the reversals exclude a single variable column of fixed-opacity dust in front of a steady source, even with constant additional light. Variable visibility of the star and emission from warm dust can account for the measurements. The geometry remains undetermined.
+\end{quotation}
+\vspace{7pt}
+{\large\bfseries 1\quad Introduction\par}\vspace{6pt}\noindent
+A star passing behind a dusty inner disk usually fades more at short wavelengths than at long ones. Any steady emission from the disk further reduces the fractional depth of the infrared dip. Neither effect can make the infrared source brighten while the star fades. The sign of the change provides a simple test that does not require an unobscured stellar spectrum.
+
+Simultaneous CoRoT and Spitzer photometry has shown that young stars can have quite different optical and infrared light curves (Cody et al. 2014). In some systems, groups of short dips recur close to the stellar rotation period (Stauffer et al. 2015). Such measurements probe both the material that intercepts the stellar light and the material that reradiates it. SPHEREx extends this test to isolated stars, provided the wavelength and time coordinates are kept together.
+
+TIC\,146909530 lies at $82.3$\,pc by direct inversion of its Gaia DR4 parallax of $12.157\pm0.032$\,mas. The Gaia DR4 identifier is 2947636987257718400. We identify the same star with 2MASS J06560068$-$1630564 and ATO J104.0029$-$16.5157. Marton et al. (2016) selected it as a candidate young stellar object. Petrosky et al. (2021) found WISE variability without an adopted period. Gaia records a 4.23\,mag range in $G$ and classifies it as an aperiodic dipper with a characteristic time of 0.4\,d (Audard et al. 2026). We use the term dipper to describe the light curve. Its age and the presence of an accreting disk remain open.
+
+The star came to our attention in a search for large optical excursions among nearby stars. A modulation near 1.285\,d occurs both in ATLAS and in the full Gaia series (Sect.~4). Here we ask a different question. Does the infrared emission vary in the same direction as the short-wavelength light? A spectrum assembled over several days can give a misleading answer for a source that varies in hours. We compare simultaneous detector pairs at two epochs, ordering the comparisons by how closely the wavelengths repeat.
+
+\sub{The observational test}
+We use three sets of data for distinct purposes. The SPHEREx images supply both colours at each of the epochs that enter the sign test. TESS provides an independent clock and a check on the location of the flux change during one later scan. Gaia and ZTF give the longer optical record. We do not assign an optical state to a SPHEREx exposure from a period extrapolated across years.
+
+\newpage
+\sect{2}{Repeat photometry with SPHEREx}
+We retrieved 369 Level 2 spectral images from the IRSA DR1 and Quick Release 3 collections. At each position the focal plane provides a short and a long wavelength in one of three detector combinations (1 and 4, 2 and 5, or 3 and 6). We evaluated the wavelength map at the source in each exposure. The two midpoints in every retained pair agree to within 0.002\,s.
+
+We fitted 18 point sources and a plane within 8.5 pixels of the target. We selected 2MASS sources with $K_s<16.3$ within $56\arc$, propagating Gaia positions where available. We interpolated the effective point-spread function (PSF), normalised it on its oversampled grid and converted surface brightness to flux density using the local pixel solid angle. At each trial displacement of the field we solved for fluxes and sky by weighted least squares using the image variances. We retained the source-mask bit (21) and excluded other flagged pixels.
+
+Of 356 fitted images, 335 passed both quality assessments, had a fitted shift below 0.27 pixel and had no rejected pixel within 1.25 pixels of the star. We paired exposures on complementary detectors within 5\,s, obtaining 152 two-channel visits. Requiring positive fitted fluxes and clean cores also for a comparison star $26.6\arc$ away left 134. For two visits $i,j$ more than six hours apart with the same detectors we define
+\[
+ d_{ij}=\max_{k=s,\ell}\left|\ln(\lambda_{k,j}/\lambda_{k,i})\right|.
+\]
+There are 119 comparisons with $d_{ij}\leq0.012$. We sorted them by increasing $d_{ij}$ and retained each comparison if neither visit had yet been used. This gives 52 disjoint comparisons. Several still sample the same observing day. We use counts descriptively throughout.
+
+\tabletop{1}{The three closest wavelength matches, in order. Each row reports two simultaneous flux densities in mJy. Errors are conditional on the fitted positions, PSF and pipeline variance.}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Pair & MJD (UTC) & $\lambda_s$ ($\mu$m) & $\lambda_\ell$ ($\mu$m) & $F_s$ & $F_\ell$ \\
+\midrule
+A & 60949.63250 & 0.79649 & 2.60717 & $4.25\pm0.08$ & $17.92\pm0.13$\\
+  & 60960.23313 & 0.79650 & 2.60720 & $2.34\pm0.07$ & $22.07\pm0.15$\\
+\addlinespace
+B & 60957.64778 & 1.81480 & 4.56817 & $14.80\pm0.13$ & $25.67\pm0.36$\\
+  & 60992.01244 & 1.81491 & 4.56827 & $21.51\pm0.16$ & $19.30\pm0.31$\\
+\addlinespace
+C & 60953.97550 & 1.16716 & 3.90435 & $27.53\pm0.18$ & $27.92\pm0.31$\\
+  & 60961.65935 & 1.16723 & 3.90444 & $1.82\pm0.06$ & $13.57\pm0.22$\\
+\bottomrule
+\end{tabular*}
+\tnote{The maximum logarithmic wavelength differences are $1.95$, $6.18$ and $6.19$ in units of $10^{-5}$. Wavelengths are tabulated to show repeatability. The spectral resolution is much coarser.}
+\tableend
+\noindent
+The two nearest matches give changes of opposite sign between channels. The third gives the largest short-channel change among the 52 comparisons. All six visits are in 2025. The dates bracket different states and do not measure transition durations. The choice to examine these particular matches and the numerical cuts followed inspection of the light curves.
+
+\newpage
+\sect{3}{How secure are the sign reversals?}
+The median absolute change is 1.10\,mag in the short channel and 0.42\,mag in the long channel. The short channel varies more in 46 of the 52 comparisons. The same is true in 33 of 36 comparisons at half the wavelength tolerance and in 44 of 50 when we require at least 20 days between visits and repeat the matching. Eleven of the original 52 lie in opposite-sign quadrants of Fig.~1. Several lie close to an axis.
+
+\fig{1}{changes}{Changes between visits, positive for brightening. Symbols distinguish the three detector combinations. The comparison star is measured on the same images. Its panel has a much smaller scale. A, B and C refer to Table~1. A foreground screen of fixed opacity and variable column can populate only the two same-sign quadrants or their boundaries.}
+\noindent
+Mean squared pixel residuals in units of the pipeline variance range from 0.90 to 8.95 for the images in Table~1. The errors there understate the full uncertainty. We therefore changed the extraction in four ways. We fixed the positions, used the nearest tabulated PSF, allowed the target to move relative to the field, and summed a circular aperture of radius 1.8 pixels with a masked sky annulus at 3--6 pixels. We also divided each fitted flux by that of 2MASS J06555951$-$1630363. The comparison star has median absolute changes of 0.025 and 0.033\,mag in the two channels. Its largest long-channel change is 0.215\,mag, which cautions against assigning a formal significance from the pipeline errors alone.
+
+\tabletop{2}{Later to earlier flux ratios. The ranges span all extractions including division by the comparison star. They quantify sensitivity to the reduction and are not confidence intervals.}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & $F_{s,2}/F_{s,1}$ & Range & $F_{\ell,2}/F_{\ell,1}$ & Range & Control ratios $(s,\ell)$\\
+\midrule
+A & 0.550 & 0.550--0.568 & 1.231 & 1.198--1.243 & 0.979,\ 1.028\\
+B & 1.453 & 1.370--1.533 & 0.752 & 0.711--0.762 & 0.948,\ 1.058\\
+C & 0.066 & 0.066--0.068 & 0.486 & 0.478--0.492 & 0.989,\ 1.017\\
+\bottomrule
+\end{tabular*}
+\tableend
+\noindent
+The fitted displacement of the target was less than 0.05 pixel relative to the fitted field in each free-centroid fit in Table~1. Four disjoint comparisons retain opposite signs and a factor of at least 1.10 in each channel under every check. Two of these share an observing day with B. A coincident unresolved variable or a systematic effect specific to the target remains possible.
+
+\newpage
+\sect{4}{An optical counterpart on a time-scale of hours}
+TESS observed the field during 43 SPHEREx detector pairs in sectors 108 and 109. We converted geocentric UTC exposure times to approximate barycentric TDB, requiring a TESS sample within 2.5\,min. We used the median within 5\,min. We measured the flux on $9\times9$ pixel TESSCut images with zero quality flags, subtracting the median outside a radius of 3.5 pixels and applying Gaussian weights of width 0.74 pixel. We rejected frames with high backgrounds. A nearby star contributes to this aperture, so its fractional changes are diluted.
+
+\fig{2}{october}{TESS sector 108 and simultaneous SPHEREx coverage. Each symbol in the lower panel samples a different wavelength within the indicated interval. Visits I and II bracket the rise at closely matched settings. The continuous upper sequence measures its time dependence in a fixed passband.}
+\noindent
+Between I and II, 6.48\,h apart, the flux rose from 2.80 to 12.70\,mJy at 0.799 and $0.807\,\mu$m, and from 16.56 to 26.34\,mJy at 2.617 and $2.646\,\mu$m. The control ratios were 0.981 and 1.025. These settings differ by about one per cent, a larger mismatch than in Table~1. The TESS count rate rose from 466 to 675\,e$^-\,{\rm s}^{-1}$. A Gaussian fit to the difference of two median images within 15\,min of each epoch places the change 0.14 pixel from the target and 1.19 pixels from the comparison star. Using 6 or 30\,min changes the target offset by less than 0.003 pixel. TESS confirms the 2026 rise. It did not observe A or B.
+
+\sub{The recurrent component}
+The ATLAS catalogue (Heinze et al. 2018, Table~4, row 832943) gives 1.283730\,d in the initial \texttt{fp-LSper} column and 8.425227\,d in \texttt{fp-period}. The full Gaia rotation series yields 1.285366\,d, while the adopted value is 1.622294\,d (Distefano et al. 2026). Three overlapping segments near 1.62\,d have sampling-window amplitudes of 0.77--0.82 at the frequency difference from 1.28475\,d. The window amplitude is the modulus of the mean unit phasor at that frequency difference. A further segment near 1.60\,d has an amplitude of only 0.09. Sampling can mix the two signals in some segments. It need not explain all of them.
+
+\newpage
+\sect{5}{Colour and recurrence in the optical data}
+We fitted a sinusoid and an intercept to 232 nightly ZTF $r$ magnitudes and 144 Gaia $G$ measurements. For ZTF we subtracted a local photometric zero point per exposure and took the median within each integer MJD. We used unweighted Lomb--Scargle fits. The strongest peaks between 0.12 and 5 cycles per day lie at 1.28474 and 1.28538\,d, respectively. In ZTF $g$ the strongest peak is at 0.523\,d. For each of seven TESS sectors (41\,996 cadences in total) we compared a fixed 1.28475\,d sinusoid with one at 1.622294\,d. Neither period was tuned to TESS. We refitted amplitude, phase and mean with successive 2.6\,d blocks withheld, scoring each block by its mean squared error. We report $1-\sum_b{\rm MSE}_{b,\rm fit}/\sum_b{\rm MSE}_{b,\rm mean}$, where the baseline is the training mean.
+
+\fig{3}{colours}{Left, Gaia epoch colours and two descriptive fits, a straight line and a continuous broken line. Grey points have larger red-band errors. Right, predictive scores for the two periods, using unfiltered TESS aperture flux. A negative score means that the training mean predicted withheld data better.}
+\noindent
+The shorter period improves prediction in six sectors. In sector 110 both periods fail and the highest peak is at 4.48\,d. With 30\,d blocks the Gaia period scores $+0.109$ in Gaia and $-0.022$ in ZTF $r$. The ZTF period scores $-0.025$ and $+0.104$, respectively. These optical periods are data-derived. Only their comparison on TESS is external. We find a recurrent time-scale without a phase-connected ephemeris.
+
+Gaia assigns the source a colour-independent label from a single global relation. Among 130 paired $G$ and $G_{\rm RP}$ measurements, the star reddens as it fades on the bright branch. A continuous fit with a break chosen near $G=16.6$ gives slopes of $+0.078$ and $-0.029$ in $G-G_{\rm RP}$ against $G$. Resampling 38 occupied 30\,d blocks 6000 times gives central 95 per cent intervals of $[0.065,0.095]$ and $[-0.059,0.013]$. They are conditional on the chosen break. Withholding blocks gives rms errors of 0.072, 0.063 and 0.062\,mag for a line, a broken line and a quadratic. The bright and faint slopes become $+0.071$ and $+0.018$ if we require $\sigma_{\rm RP}<0.04$\,mag. The flattening is more secure than any blue turn. The shared $G$ term also correlates errors on the two axes.
+
+\newpage
+\sect{6}{The origin of the infrared light}
+For a constant source behind a screen of variable column $N$, with a fixed additive contribution $C_\nu$, the received flux is
+\[
+ F_\nu(N)=S_\nu\exp(-\kappa_\nu N)+C_\nu.
+\]
+For $S_\nu,\kappa_\nu\geq0$ the derivative with respect to $N$ is non-positive at every wavelength. This argument applies at fixed wavelength. We assume the tiny wavelength offsets in Table~1 have negligible effect on the continuum. The same sign constraint holds for a variable covering fraction at fixed optical depth and for a single spot of fixed spectrum whose contrast keeps its sign. A and B violate this constraint if the measured changes belong to the same unresolved system. In A the additional long-wavelength contribution must grow by at least 4.15\,mJy if the transmitted star fades. In B it must fall by at least 6.37\,mJy if the star brightens. These bounds are conditional on the short channel tracing the star.
+
+Pair C behaves differently. The flux lost at the two wavelengths has a ratio of $25.71/14.35=1.79$. Equating this to a ratio of Planck functions $B_\nu$ at the channel centres gives approximately 3230\,K. A cool photosphere disappearing behind optically thick structure could produce such a change. The difference colour alone cannot establish the temperature of the underlying star.
+
+To illustrate the scale of the required changes, we represent both epochs by a sum of 3200 and 1200\,K Planck spectra. We chose these temperatures to represent a cool stellar continuum and warm dust. Solving for their two normalisations independently at each epoch gives non-negative contributions in 51 of 52 comparisons. In A the stellar contribution at $2.607\,\mu$m falls by 3.35\,mJy while the warm contribution rises by 7.50\,mJy. In B the corresponding changes at $4.568\,\mu$m are $+3.90$ and $-10.27$\,mJy. The two fluxes determine two coefficients exactly. This exercise tests feasibility and provides no degrees of freedom for model selection.
+
+One possibility is an inner disk whose illuminated surface becomes more visible as it obscures the star. Variable accretion, different optical depths along the two lines of sight and a second unresolved source could also change the relative weights. Simultaneous measurements in a third band would test the example quantitatively. For the same endpoint colours as A the model predicts a loss of 3.49\,mJy at $1.25\,\mu$m and a gain of 1.47\,mJy at $2.2\,\mu$m. The sign reversal is the observational result. Its connection to the 1.285\,d modulation has yet to be established.
+
+\par\vspace{9pt}{\small\noindent\textbf{Data and acknowledgements.}\enspace
+The accompanying tables identify the exposures and provide the photometry and checks. We used data from SPHEREx, a joint project of the Jet Propulsion Laboratory and the California Institute of Technology funded by NASA. We obtained the spectral images through the NASA/IPAC Infrared Science Archive (\href{https://doi.org/10.26131/IRSA678}{DR1} and \href{https://doi.org/10.26131/IRSA662}{QR3}). We also used TESS data from MAST, ZTF DR24 from IRSA, ESA Gaia data processed by DPAC, 2MASS, SIMBAD and VizieR at CDS.
+
+\par\vspace{6pt}\noindent\textbf{Use of generative AI.}\enspace
+OpenAI Codex using GPT-6.2 Astra assisted with the design, retrieval, analysis, figures, literature search, drafting and methodological checks. Independent human review is pending.\par}
+
+\vspace{9pt}
+\head{References}{refs}
+{\fontsize{9.3}{11.2}\selectfont\noindent\begin{minipage}[t]{.48\linewidth}
+\entry{https://arxiv.org/abs/2612.03491}{Audard, M., et al. 2026, arXiv:2612.03491}
+\entry{https://arxiv.org/abs/1401.6582}{Cody, A. M., et al. 2014, AJ, 147, 82}
+\entry{https://arxiv.org/abs/2612.02744}{Distefano, E., et al. 2026, arXiv:2612.02744}
+\end{minipage}\hfill\begin{minipage}[t]{.50\linewidth}
+\entry{https://doi.org/10.3847/1538-3881/aae47f}{Heinze, A. N., et al. 2018, AJ, 156, 241}
+\entry{https://doi.org/10.1093/mnras/stw398}{Marton, G., et al. 2016, MNRAS, 458, 3479}
+\entry{https://doi.org/10.1093/mnras/stab592}{Petrosky, E., et al. 2021, MNRAS, 503, 3975}
+\entry{https://arxiv.org/abs/1501.06609}{Stauffer, J., et al. 2015, AJ, 149, 130}\end{minipage}\par}
+\end{document}
