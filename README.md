@@ -1,6 +1,6 @@
 # TIC 146909530 (`Gaia DR4 2947636987257718400`) — Simultaneous Opposite-Sign Optical and Infrared Changes in NASA SPHEREx
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25043489.svg)](https://doi.org/10.5281/zenodo.25043489) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** David Jiménez Alba (`@noemascope` / `@Belzedar94`), Independent Researcher, Spain  
 **AI Disclosure:** Built with AI assistance (Claude / Google Antigravity); all measurements are 100% independently reproducible offline.
@@ -13,6 +13,7 @@ In simultaneous two-detector exposures (`<0.002 s` apart) from **NASA SPHEREx DR
 
 Both reversals survive 5 independent extraction methods, `<0.05 px` centroid stability, and a same-image comparison star (`2–5%`), ruling out any single fixed-opacity dust veil in front of a steady source.
 
+- **Zenodo Archive (Version DOI):** https://doi.org/10.5281/zenodo.25043489 (Concept DOI: https://doi.org/10.5281/zenodo.25043488)
 - **Skydex:** https://skydex.org/tic-146909530-spherex-reversals
 - **Offline verification:** `python3 scripts/reproduce_all_numbers.py`
 
